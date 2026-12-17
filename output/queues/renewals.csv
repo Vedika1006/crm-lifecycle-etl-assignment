@@ -1,0 +1,10 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0093,Renewals,P1,Renewal window,19.5,Contract ends in 7 days (renewal window),Kabir,Patel,Bright Mobility 56,kabir.patel@bright-mobility-56.example.com,400,India,Referral
+L0174,Renewals,P1,Renewal window,16.25,Contract ends in 11 days (renewal window),Omar,Rossi,Bright Systems 74,omar.rossi@bright-systems-74.example.com,80,India,Website
+L0138,Renewals,P1,Renewal window,11.5,Contract ends in 8 days (renewal window),Hana,Sharma,Pioneer Logistics 62,hana.sharma@pioneer-logistics-62.example.com,250,United States,Paid Search
+L0066,Renewals,P1,Renewal window,5.5,Contract ends in 6 days (renewal window),Zara,Smith,Bright Logistics 28,zara.smith@bright-logistics-28.example.com,1200,India,Trade Show
+L0121,Renewals,P1,Renewal window,5.0,Contract ends in 7 days (renewal window),Omar,Singh,Nova Retail 97,omar.singh@nova-retail-97.example.com,3000,United States,Partner
+L0031,Renewals,P2,Renewal window,23.5,Contract ends in 48 days (renewal window),Chloe,Kapoor,Zen Health 58,chloe.kapoor@zen-health-58.example.com,1200,India,Paid Search
+L0212,Renewals,P2,Renewal window,12.0,Contract ends in 40 days (renewal window),Lucas,Silva,Apex Studio 70,lucas.silva@apex-studio-70.example.com,12,United Kingdom,Paid Search
+L0021,Renewals,P2,Renewal window,4.75,Contract ends in 49 days (renewal window),Aarav,Silva,Orbit Foods 7,aarav.silva@orbit-foods-7.example.com,80,United States,Trade Show
+L0019,Renewals,P2,Renewal window,4.0,Contract ends in 39 days (renewal window),Lucas,Khan,North Logistics 22,lucas.khan@north-logistics-22.example.com,150,United States,Partner

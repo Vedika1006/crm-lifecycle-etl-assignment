@@ -1,0 +1,11 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0007,Reactivation,P3,Dormant,0.5,"Last activity 2026-03-04, more than 90 days ago",Nina,Fox,North Works 54,nina.fox@north-works-54.example.com,3000,India,Outbound
+L0054,Reactivation,P3,Dormant,0.5,"Last activity 2026-02-24, more than 90 days ago",Emma,Kapoor,Zen Works 95,emma.kapoor@zen-works-95.example.com,12,Germany,Paid Search
+L0077,Reactivation,P3,Dormant,0.5,"Last activity 2026-04-15, more than 90 days ago",Omar,Das,Zen Logistics 46,omar.das@zen-logistics-46.example.com,12,United Kingdom,Paid Search
+L0194,Reactivation,P3,Dormant,0.5,"Last activity 2026-07-03, more than 90 days ago",Zara,Roy,Bright Mobility 1,zara.roy@bright-mobility-1.example.com,400,United Kingdom,Outbound
+L0115,Reactivation,P3,Dormant,0.25,"Last activity 2025-11-18, more than 90 days ago",Sofia,Walker,Blue Health 52,sofia.walker@blue-health-52.example.com,400,UAE,Partner
+L0128,Reactivation,P3,Dormant,0.25,"Last activity 2025-12-28, more than 90 days ago",Ethan,Kapoor,Apex Foods 61,ethan.kapoor@apex-foods-61.example.com,650,United States,Outbound
+L0164,Reactivation,P3,Dormant,0.25,"Last activity 2026-05-07, more than 90 days ago",Olivia,Khan,Cedar Foods 42,olivia.khan@cedar-foods-42.example.com,650,United States,Referral
+L0171,Reactivation,P3,Dormant,0.25,"Last activity 2025-12-29, more than 90 days ago",Maya,Kapoor,Nova Mobility 93,maya.kapoor@nova-mobility-93.example.com,250,United States,Website
+L0202,Reactivation,P3,Dormant,0.25,"Last activity 2026-02-20, more than 90 days ago",Emma,Costa,Bright Mobility 77,emma.costa@bright-mobility-77.example.com,25,United States,Website
+L0237,Reactivation,P3,Dormant,0.25,"Last activity 2025-12-06, more than 90 days ago",Emma,Sharma,Summit Works 44,emma.sharma@summit-works-44.example.com,150,United States,Partner

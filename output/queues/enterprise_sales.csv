@@ -1,0 +1,12 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0063,Enterprise Sales,P1,Opportunity,64.5,Open opportunity in progress,Olivia,Roy,Bright Foods 72,olivia.roy@bright-foods-72.example.com,650,India,Referral
+L0040,Enterprise Sales,P1,Opportunity,57.5,Open opportunity in progress,Kabir,Singh,Blue Foods 7,kabir.singh@blue-foods-7.example.com,400,United States,Website
+L0147,Enterprise Sales,P1,Opportunity,55.5,Open opportunity in progress,Sofia,Rossi,Orbit Systems 26,sofia.rossi@orbit-systems-26.example.com,250,United States,Website
+L0233,Enterprise Sales,P1,Opportunity,51.0,Open opportunity in progress,Rohan,Patel,Apex Logistics 14,rohan.patel@apex-logistics-14.example.com,400,Germany,Trade Show
+L0197,Enterprise Sales,P1,Opportunity,50.5,Open opportunity in progress,Liam,Brown,Orbit Health 11,liam.brown@orbit-health-11.example.com,400,India,Paid Search
+L0083,Enterprise Sales,P1,Opportunity,47.0,Open opportunity in progress,Sofia,Roy,Cedar Finance 55,sofia.roy@cedar-finance-55.example.com,250,UAE,Partner
+L0142,Enterprise Sales,P1,Opportunity,47.0,Open opportunity in progress,Nina,Silva,Blue Logistics 99,nina.silva@blue-logistics-99.example.com,400,India,Partner
+L0223,Enterprise Sales,P1,Opportunity,43.5,Open opportunity in progress,Hana,Das,Summit Finance 75,hana.das@summit-finance-75.example.com,650,United Kingdom,Partner
+L0217,Enterprise Sales,P1,Opportunity,42.5,Open opportunity in progress,Aarav,Mehta,Nova Works 63,aarav.mehta@nova-works-63.example.com,1200,India,Referral
+L0226,Enterprise Sales,P1,Opportunity,40.0,Open opportunity in progress,Isha,Kapoor,Nova Mobility 85,isha.kapoor@nova-mobility-85.example.com,3000,United States,Outbound
+L0185,Enterprise Sales,P2,SQL,62.5,Score 62.5 is at or above the SQL threshold 60,Liam,Rossi,Blue Foods 50,liam.rossi@blue-foods-50.example.com,250,United States,Trade Show

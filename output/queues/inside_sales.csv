@@ -1,0 +1,15 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0158,Inside Sales,P1,Opportunity,59.0,Open opportunity in progress,Omar,Walker,Zen Studio 12,omar.walker@zen-studio-12.example.com,,United States,Referral
+L0018,Inside Sales,P1,Opportunity,54.5,Open opportunity in progress,Dev,Costa,Nova Mobility 80,dev.costa@nova-mobility-80.example.com,12,India,Webinar
+L0016,Inside Sales,P1,Opportunity,54.0,Open opportunity in progress,Ethan,Müller,North Studio 98,ethan.muller@north-studio-98.example.com,40,UAE,Referral
+L0122,Inside Sales,P1,Opportunity,51.5,Open opportunity in progress,Olivia,Silva,Blue Health 27,olivia.silva@blue-health-27.example.com,80,India,Website
+L0081,Inside Sales,P1,Opportunity,50.5,Open opportunity in progress,Omar,Iyer,Apex Studio 74,omar.iyer@apex-studio-74.example.com,,United Kingdom,Website
+L0098,Inside Sales,P1,Opportunity,50.5,Open opportunity in progress,Zara,Nguyen,Orbit Health 5,zara.nguyen@orbit-health-5.example.com,150,United Kingdom,Webinar
+L0124,Inside Sales,P1,Opportunity,50.0,Open opportunity in progress,Chloe,Brown,Cedar Studio 19,chloe.brown@cedar-studio-19.example.com,40,UAE,Outbound
+L0033,Inside Sales,P1,Opportunity,48.0,Open opportunity in progress,Isha,Rossi,Nova Finance 45,isha.rossi@nova-finance-45.example.com,12,India,Website
+L0172,Inside Sales,P1,Opportunity,47.0,Open opportunity in progress,Rohan,Nguyen,Zen Health 97,rohan.nguyen@zen-health-97.example.com,150,United States,Referral
+L0222,Inside Sales,P1,Opportunity,39.0,Open opportunity in progress,Noah,Smith,Apex Labs 73,noah.smith@apex-labs-73.example.com,25,United Kingdom,Website
+L0036,Inside Sales,P1,Opportunity,38.0,Open opportunity in progress,Noah,Mehta,North Labs 33,noah.mehta@north-labs-33.example.com,80,United Kingdom,Paid Search
+L0104,Inside Sales,P1,Opportunity,38.0,Open opportunity in progress,Dev,Sharma,Bright Retail 26,dev.sharma@bright-retail-26.example.com,12,United States,Referral
+L0239,Inside Sales,P1,Opportunity,30.0,Open opportunity in progress,Dev,Patel,Pioneer Systems 54,dev.patel@pioneer-systems-54.example.com,,Germany,Trade Show
+L0136,Inside Sales,P2,SQL,62.5,Score 62.5 is at or above the SQL threshold 60,Kabir,Lee,Zen Works 99,kabir.lee@zen-works-99.example.com,80,India,Paid Search

@@ -1,0 +1,69 @@
+CRM lifecycle ETL run | as-of 2026-11-16 | rules version 1.0.0
+read       leads.csv                         259
+read       activities.csv                    963
+read       opportunities.csv                  99
+read       orders.csv                         68
+read       tickets.csv                        82
+cleaned    leads.csv                         250
+cleaned    activities.csv                    942
+cleaned    opportunities.csv                  99
+cleaned    orders.csv                         66
+cleaned    tickets.csv                        81
+rejected   leads.csv                           9
+rejected   activities.csv                     21
+rejected   opportunities.csv                   0
+rejected   orders.csv                          2
+rejected   tickets.csv                         1
+rejected   total                              33
+deduped    survivor leads                    240
+deduped    merged duplicate rows              10
+scored     leads                             240
+routed     leads                             240
+             Active customer                  16
+             Customer at risk                  7
+             Disqualified                     11
+             Dormant                          10
+             Lapsed customer                  15
+             Lost                              7
+             MQL                              24
+             Onboarding                       15
+             Opportunity                      23
+             Renewal window                    9
+             SQL                               2
+             Subscriber                      101
+loaded     clean_leads                       240
+loaded     clean_activities                  942
+loaded     clean_opportunities                99
+loaded     clean_orders                       66
+loaded     clean_tickets                      81
+loaded     lead_merge_map                    250
+loaded     lead_scores                       240
+loaded     rejects                            33
+loaded     lead_lifecycle                    240
+queue      inside_sales.csv                   14
+queue      enterprise_sales.csv               11
+queue      customer_success_onboarding.csv     15
+queue      service.csv                         7
+queue      renewals.csv                        9
+queue      win_back.csv                       22
+queue      account_management.csv             16
+queue      marketing_nurture.csv             136
+queue      reactivation.csv                   10
+
+Leads per team:
+  Inside Sales                     14
+  Enterprise Sales                 11
+  Customer Success (Onboarding)     15
+  Service                           7
+  Renewals                          9
+  Win-back                         22
+  Account Management               16
+  Marketing Nurture               136
+  Reactivation                     10
+Rejects by reason:
+  activity_after_as_of              4
+  duplicate_activity_id             6
+  invalid_email                     4
+  missing_email                     5
+  parent_lead_rejected              5
+  unknown_lead_id                   9

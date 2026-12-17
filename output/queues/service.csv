@@ -1,0 +1,8 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0037,Service,P1,Customer at risk,8.0,Customer has an escalated ticket or an open/pending high-severity ticket,Kabir,Roy,Pioneer Logistics 58,kabir.roy@pioneer-logistics-58.example.com,3000,United Kingdom,Website
+L0175,Service,P1,Customer at risk,7.75,Customer has an escalated ticket or an open/pending high-severity ticket,Nina,Mehta,Summit Labs 79,nina.mehta@summit-labs-79.example.com,150,United Kingdom,Paid Search
+L0118,Service,P1,Customer at risk,6.25,Customer has an escalated ticket or an open/pending high-severity ticket,Isha,Kapoor,Pioneer Finance 91,isha.kapoor@pioneer-finance-91.example.com,25,United States,Outbound
+L0139,Service,P1,Customer at risk,5.25,Customer has an escalated ticket or an open/pending high-severity ticket,Emma,Singh,Apex Foods 36,emma.singh@apex-foods-36.example.com,650,United States,Outbound
+L0133,Service,P1,Customer at risk,4.0,Customer has an escalated ticket or an open/pending high-severity ticket,Rohan,Brown,Cedar Studio 72,rohan.brown@cedar-studio-72.example.com,650,United States,Outbound
+L0123,Service,P1,Customer at risk,2.75,Customer has an escalated ticket or an open/pending high-severity ticket,Dev,Patel,North Finance 65,dev.patel@north-finance-65.example.com,25,United Kingdom,Paid Search
+L0228,Service,P1,Customer at risk,1.0,Customer has an escalated ticket or an open/pending high-severity ticket,Hana,Khan,Apex Health 48,hana.khan@apex-health-48.example.com,1200,UAE,Paid Search

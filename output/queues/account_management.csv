@@ -1,0 +1,17 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0182,Account Management,P3,Active customer,19.5,"Active customer, contract runs to 2027-07-16",Zara,Walker,Bright Studio 5,zara.walker@bright-studio-5.example.com,250,United Kingdom,Webinar
+L0103,Account Management,P3,Active customer,16.75,"Active customer, contract runs to 2027-06-04",Maya,Nguyen,Nova Foods 19,maya.nguyen@nova-foods-19.example.com,3000,United States,Website
+L0148,Account Management,P3,Active customer,16.5,"Active customer, contract runs to 2027-03-06",Maya,Singh,Bright Studio 14,maya.singh@bright-studio-14.example.com,40,United States,Website
+L0224,Account Management,P3,Active customer,15.75,"Active customer, contract runs to 2027-02-28",Lucas,Nguyen,Pioneer Works 44,lucas.nguyen@pioneer-works-44.example.com,650,United States,Website
+L0064,Account Management,P3,Active customer,13.75,"Active customer, contract runs to 2027-05-29",Dev,Silva,Summit Works 27,dev.silva@summit-works-27.example.com,250,United Kingdom,Webinar
+L0218,Account Management,P3,Active customer,8.25,"Active customer, contract runs to 2027-05-22",Sofia,Kapoor,Zen Studio 33,sofia.kapoor@zen-studio-33.example.com,650,United Kingdom,Outbound
+L0006,Account Management,P3,Active customer,8.0,"Active customer, contract runs to 2027-04-05",Noah,Brown,Cedar Foods 87,noah.brown@cedar-foods-87.example.com,40,United States,Referral
+L0058,Account Management,P3,Active customer,8.0,"Active customer, contract runs to 2027-07-06",Omar,Iyer,Zen Retail 23,omar.iyer@zen-retail-23.example.com,3000,India,Webinar
+L0005,Account Management,P3,Active customer,6.0,"Active customer, contract runs to 2027-08-11",Lucas,Smith,Nova Finance 83,lucas.smith@nova-finance-83.example.com,1200,United States,Webinar
+L0168,Account Management,P3,Active customer,4.5,"Active customer, contract runs to 2027-02-18",Lucas,Müller,Pioneer Foods 68,lucas.muller@pioneer-foods-68.example.com,80,Germany,Website
+L0032,Account Management,P3,Active customer,3.0,"Active customer, contract runs to 2027-04-10",Omar,Costa,Apex Systems 48,omar.costa@apex-systems-48.example.com,40,United States,Outbound
+L0022,Account Management,P3,Active customer,2.5,"Active customer, contract runs to 2027-05-16",Arjun,Khan,North Systems 99,arjun.khan@north-systems-99.example.com,400,UAE,Trade Show
+L0181,Account Management,P3,Active customer,1.0,"Active customer, contract runs to 2027-07-26",Nina,Roy,Apex Foods 46,nina.roy@apex-foods-46.example.com,150,United States,Website
+L0041,Account Management,P3,Active customer,0.5,"Active customer, contract runs to 2027-09-07",Zara,Costa,Zen Works 9,zara.costa@zen-works-9.example.com,25,United States,Partner
+L0102,Account Management,P3,Active customer,0.5,"Active customer, contract runs to 2027-04-10",Emma,Brown,Bright Mobility 34,emma.brown@bright-mobility-34.example.com,250,Germany,Paid Search
+L0234,Account Management,P3,Active customer,0.5,"Active customer, contract runs to 2027-05-04",Rohan,Costa,Apex Works 21,rohan.costa@apex-works-21.example.com,3000,India,Trade Show

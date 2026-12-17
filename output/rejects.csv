@@ -1,0 +1,34 @@
+source_file,row_id,reason_code,reason
+leads.csv,L8000,missing_email,email is blank
+leads.csv,L8001,missing_email,email is blank
+leads.csv,L8002,missing_email,email is blank
+leads.csv,L8003,missing_email,email is blank
+leads.csv,L8004,missing_email,email is blank
+leads.csv,L8500,invalid_email,email 'john.doe@@mail.com' is not a valid address
+leads.csv,L8501,invalid_email,email 'no-at-sign.com' is not a valid address
+leads.csv,L8502,invalid_email,email 'a@b' is not a valid address
+leads.csv,L8503,invalid_email,email 'x y@z.com' is not a valid address
+activities.csv,A00943,parent_lead_rejected,lead 'L8000' was rejected
+activities.csv,A00944,parent_lead_rejected,lead 'L8001' was rejected
+activities.csv,A00945,parent_lead_rejected,lead 'L8002' was rejected
+activities.csv,A00946,parent_lead_rejected,lead 'L8003' was rejected
+activities.csv,A00947,parent_lead_rejected,lead 'L8004' was rejected
+activities.csv,A00948,unknown_lead_id,lead_id 'L7771' does not exist in leads
+activities.csv,A00949,unknown_lead_id,lead_id 'L7772' does not exist in leads
+activities.csv,A00950,unknown_lead_id,lead_id 'L7773' does not exist in leads
+activities.csv,A00951,unknown_lead_id,lead_id 'L7774' does not exist in leads
+activities.csv,A00952,unknown_lead_id,lead_id 'L7775' does not exist in leads
+activities.csv,A00953,unknown_lead_id,lead_id 'L7776' does not exist in leads
+activities.csv,A00586,duplicate_activity_id,exact duplicate of an earlier row with activity_id A00586
+activities.csv,A00646,duplicate_activity_id,exact duplicate of an earlier row with activity_id A00646
+activities.csv,A00816,duplicate_activity_id,exact duplicate of an earlier row with activity_id A00816
+activities.csv,A00791,duplicate_activity_id,exact duplicate of an earlier row with activity_id A00791
+activities.csv,A00725,duplicate_activity_id,exact duplicate of an earlier row with activity_id A00725
+activities.csv,A00317,duplicate_activity_id,exact duplicate of an earlier row with activity_id A00317
+activities.csv,A00954,activity_after_as_of,activity dated 2026-12-23 is after the as-of date 2026-11-16
+activities.csv,A00955,activity_after_as_of,activity dated 2026-12-01 is after the as-of date 2026-11-16
+activities.csv,A00956,activity_after_as_of,activity dated 2026-12-18 is after the as-of date 2026-11-16
+activities.csv,A00957,activity_after_as_of,activity dated 2026-11-26 is after the as-of date 2026-11-16
+orders.csv,O00067,unknown_lead_id,lead_id 'L7771' does not exist in leads
+orders.csv,O00068,unknown_lead_id,lead_id 'L7772' does not exist in leads
+tickets.csv,T00082,unknown_lead_id,lead_id 'L7773' does not exist in leads

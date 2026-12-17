@@ -1,0 +1,137 @@
+lead_id,team,priority,stage,score,reason,first_name,last_name,company,email,company_size,country,source
+L0205,Marketing Nurture,P2,MQL,59.0,Score 59.0 is at or above the MQL threshold 30,Arjun,Smith,Pioneer Retail 99,arjun.smith@pioneer-retail-99.example.com,40,United States,Referral
+L0009,Marketing Nurture,P2,MQL,58.5,Score 58.5 is at or above the MQL threshold 30,Nina,Mehta,Nova Works 10,nina.mehta@nova-works-10.example.com,150,India,Webinar
+L0178,Marketing Nurture,P2,MQL,57.0,Score 57.0 is at or above the MQL threshold 30,Dev,Iyer,Cedar Finance 12,dev.iyer@cedar-finance-12.example.com,3000,India,Referral
+L0108,Marketing Nurture,P2,MQL,56.0,Score 56.0 is at or above the MQL threshold 30,Isha,Müller,Blue Logistics 58,isha.muller@blue-logistics-58.example.com,150,India,Trade Show
+L0214,Marketing Nurture,P2,MQL,55.5,Score 55.5 is at or above the MQL threshold 30,Emma,Rossi,Blue Works 76,emma.rossi@blue-works-76.example.com,12,India,Partner
+L0078,Marketing Nurture,P2,MQL,55.0,Score 55.0 is at or above the MQL threshold 30,Isha,Das,Zen Works 71,isha.das@zen-works-71.example.com,1200,Germany,Outbound
+L0179,Marketing Nurture,P2,MQL,53.5,Score 53.5 is at or above the MQL threshold 30,Emma,Khan,Nova Labs 18,emma.khan@nova-labs-18.example.com,12,United Kingdom,Webinar
+L0094,Marketing Nurture,P2,MQL,53.0,Score 53.0 is at or above the MQL threshold 30,Zara,Sharma,Nova Logistics 61,zara.sharma@nova-logistics-61.example.com,1200,United States,Referral
+L0153,Marketing Nurture,P2,MQL,52.5,Score 52.5 is at or above the MQL threshold 30,Omar,Walker,Bright Works 89,omar.walker@bright-works-89.example.com,3000,United Kingdom,Website
+L0088,Marketing Nurture,P2,MQL,51.0,Score 51.0 is at or above the MQL threshold 30,Arjun,Patel,Cedar Health 60,arjun.patel@cedar-health-60.example.com,,United States,Trade Show
+L0154,Marketing Nurture,P2,MQL,50.5,Score 50.5 is at or above the MQL threshold 30,Rohan,Das,Zen Mobility 65,rohan.das@zen-mobility-65.example.com,25,India,Paid Search
+L0109,Marketing Nurture,P2,MQL,48.5,Score 48.5 is at or above the MQL threshold 30,Maya,Iyer,Nova Works 94,maya.iyer@nova-works-94.example.com,1200,United States,Paid Search
+L0145,Marketing Nurture,P2,MQL,47.0,Score 47.0 is at or above the MQL threshold 30,Noah,Das,Blue Retail 12,noah.das@blue-retail-12.example.com,40,United States,Paid Search
+L0173,Marketing Nurture,P2,MQL,47.0,Score 47.0 is at or above the MQL threshold 30,Maya,Das,Cedar Studio 15,maya.das@cedar-studio-15.example.com,12,India,Trade Show
+L0191,Marketing Nurture,P2,MQL,46.5,Score 46.5 is at or above the MQL threshold 30,Zara,Das,Summit Systems 7,zara.das@summit-systems-7.example.com,80,India,Website
+L0213,Marketing Nurture,P2,MQL,46.0,Score 46.0 is at or above the MQL threshold 30,Rohan,Fox,Apex Systems 42,rohan.fox@apex-systems-42.example.com,12,UAE,Website
+L0227,Marketing Nurture,P2,MQL,44.5,Score 44.5 is at or above the MQL threshold 30,Dev,Khan,Summit Logistics 83,dev.khan@summit-logistics-83.example.com,150,India,Webinar
+L0141,Marketing Nurture,P2,MQL,42.5,Score 42.5 is at or above the MQL threshold 30,Emma,Fox,Zen Foods 10,emma.fox@zen-foods-10.example.com,25,United States,Trade Show
+L0190,Marketing Nurture,P2,MQL,41.0,Score 41.0 is at or above the MQL threshold 30,Nina,Khan,Summit Labs 82,nina.khan@summit-labs-82.example.com,150,India,Trade Show
+L0113,Marketing Nurture,P2,MQL,40.0,Score 40.0 is at or above the MQL threshold 30,Hana,Lee,Apex Mobility 4,hana.lee@apex-mobility-4.example.com,40,United States,Partner
+L0207,Marketing Nurture,P2,MQL,39.0,Score 39.0 is at or above the MQL threshold 30,Zara,Khan,Bright Retail 40,zara.khan@bright-retail-40.example.com,40,India,Website
+L0180,Marketing Nurture,P2,MQL,38.5,Score 38.5 is at or above the MQL threshold 30,Dev,Singh,Blue Logistics 73,dev.singh@blue-logistics-73.example.com,650,Germany,Outbound
+L0012,Marketing Nurture,P2,MQL,34.0,Score 34.0 is at or above the MQL threshold 30,Maya,Singh,Summit Health 84,maya.singh@summit-health-84.example.com,12,India,Paid Search
+L0195,Marketing Nurture,P2,MQL,30.0,Score 30.0 is at or above the MQL threshold 30,Liam,Sharma,Orbit Systems 21,liam.sharma@orbit-systems-21.example.com,650,United Kingdom,Webinar
+L0060,Marketing Nurture,P3,Subscriber,20.5,Captured lead with no recent engagement,Noah,Nguyen,Apex Studio 57,noah.nguyen@apex-studio-57.example.com,25,India,Paid Search
+L0048,Marketing Nurture,P3,Subscriber,20.0,Captured lead with no recent engagement,Zara,Garcia,Summit Labs 31,zara.garcia@summit-labs-31.example.com,650,India,Trade Show
+L0051,Marketing Nurture,P3,Subscriber,20.0,Captured lead with no recent engagement,Zara,Brown,Zen Finance 7,zara.brown@zen-finance-7.example.com,12,United Kingdom,Webinar
+L0192,Marketing Nurture,P3,Subscriber,19.5,Captured lead with no recent engagement,Zara,Garcia,Apex Retail 13,zara.garcia@apex-retail-13.example.com,80,United Kingdom,Website
+L0211,Marketing Nurture,P3,Subscriber,19.0,Captured lead with no recent engagement,Dev,Roy,Nova Foods 46,dev.roy@nova-foods-46.example.com,650,United Kingdom,Website
+L0050,Marketing Nurture,P3,Subscriber,18.0,Captured lead with no recent engagement,Ethan,Müller,Zen Labs 41,ethan.muller@zen-labs-41.example.com,250,United States,Webinar
+L0186,Marketing Nurture,P3,Subscriber,18.0,Captured lead with no recent engagement,Omar,Lee,Zen Logistics 66,omar.lee@zen-logistics-66.example.com,650,United Kingdom,Partner
+L0209,Marketing Nurture,P3,Subscriber,18.0,Captured lead with no recent engagement,Ethan,Iyer,Bright Studio 1,ethan.iyer@bright-studio-1.example.com,25,United Kingdom,Partner
+L0079,Marketing Nurture,P3,Subscriber,17.5,Captured lead with no recent engagement,Dev,Singh,Zen Foods 22,dev.singh@zen-foods-22.example.com,3000,United States,Trade Show
+L0105,Marketing Nurture,P3,Subscriber,17.5,Captured lead with no recent engagement,Nina,Khan,Bright Mobility 2,nina.khan@bright-mobility-2.example.com,80,United States,Paid Search
+L0220,Marketing Nurture,P3,Subscriber,17.5,Captured lead with no recent engagement,Emma,Müller,Cedar Health 21,emma.muller@cedar-health-21.example.com,150,United States,Paid Search
+L0035,Marketing Nurture,P3,Subscriber,16.5,Captured lead with no recent engagement,Liam,Müller,Zen Foods 74,liam.muller@zen-foods-74.example.com,400,India,Outbound
+L0157,Marketing Nurture,P3,Subscriber,16.5,Captured lead with no recent engagement,Omar,Brown,Pioneer Retail 27,omar.brown@pioneer-retail-27.example.com,1200,India,Paid Search
+L0117,Marketing Nurture,P3,Subscriber,16.0,Captured lead with no recent engagement,Olivia,Costa,Zen Works 66,olivia.costa@zen-works-66.example.com,40,UAE,Referral
+L0026,Marketing Nurture,P3,Subscriber,15.5,Captured lead with no recent engagement,Dev,Iyer,Nova Logistics 85,dev.iyer@nova-logistics-85.example.com,400,United States,Trade Show
+L0082,Marketing Nurture,P3,Subscriber,15.5,Captured lead with no recent engagement,Zara,Kapoor,Orbit Logistics 2,zara.kapoor@orbit-logistics-2.example.com,250,India,Partner
+L0150,Marketing Nurture,P3,Subscriber,15.0,Captured lead with no recent engagement,Sofia,Patel,Zen Foods 85,sofia.patel@zen-foods-85.example.com,650,India,Website
+L0076,Marketing Nurture,P3,Subscriber,14.5,Captured lead with no recent engagement,Rohan,Fox,Cedar Mobility 15,rohan.fox@cedar-mobility-15.example.com,250,India,Partner
+L0085,Marketing Nurture,P3,Subscriber,14.5,Captured lead with no recent engagement,Emma,Costa,Cedar Health 82,emma.costa@cedar-health-82.example.com,1200,Germany,Webinar
+L0096,Marketing Nurture,P3,Subscriber,14.5,Captured lead with no recent engagement,Rohan,Roy,North Finance 39,rohan.roy@north-finance-39.example.com,250,Germany,Partner
+L0112,Marketing Nurture,P3,Subscriber,14.5,Captured lead with no recent engagement,Omar,Costa,North Health 98,omar.costa@north-health-98.example.com,12,UAE,Referral
+L0131,Marketing Nurture,P3,Subscriber,14.5,Captured lead with no recent engagement,Emma,Khan,Zen Health 23,emma.khan@zen-health-23.example.com,650,India,Trade Show
+L0003,Marketing Nurture,P3,Subscriber,14.0,Captured lead with no recent engagement,Kabir,Silva,Cedar Studio 2,kabir.silva@cedar-studio-2.example.com,25,Germany,Webinar
+L0044,Marketing Nurture,P3,Subscriber,13.5,Captured lead with no recent engagement,Maya,Müller,Nova Health 48,maya.muller@nova-health-48.example.com,400,United Kingdom,Partner
+L0023,Marketing Nurture,P3,Subscriber,13.0,Captured lead with no recent engagement,Maya,Khan,Pioneer Mobility 43,maya.khan@pioneer-mobility-43.example.com,,United Kingdom,Outbound
+L0074,Marketing Nurture,P3,Subscriber,13.0,Captured lead with no recent engagement,Hana,Smith,North Retail 85,hana.smith@north-retail-85.example.com,250,United Kingdom,Website
+L0126,Marketing Nurture,P3,Subscriber,13.0,Captured lead with no recent engagement,Hana,Smith,Nova Labs 69,hana.smith@nova-labs-69.example.com,80,India,Outbound
+L0069,Marketing Nurture,P3,Subscriber,12.5,Captured lead with no recent engagement,Olivia,Müller,Cedar Labs 89,olivia.muller@cedar-labs-89.example.com,25,India,Referral
+L0143,Marketing Nurture,P3,Subscriber,12.5,Captured lead with no recent engagement,Hana,Das,Zen Foods 68,hana.das@zen-foods-68.example.com,1200,United States,Referral
+L0053,Marketing Nurture,P3,Subscriber,11.5,Captured lead with no recent engagement,Arjun,Silva,Orbit Mobility 39,arjun.silva@orbit-mobility-39.example.com,650,United States,Outbound
+L0070,Marketing Nurture,P3,Subscriber,11.0,Captured lead with no recent engagement,Rohan,Müller,Apex Health 12,rohan.muller@apex-health-12.example.com,12,India,Paid Search
+L0151,Marketing Nurture,P3,Disqualified,6.0,Lead status is Disqualified,Dev,Nguyen,Pioneer Studio 54,dev.nguyen@pioneer-studio-54.example.com,25,India,Webinar
+L0210,Marketing Nurture,P3,Disqualified,6.0,Lead status is Disqualified,Emma,Brown,North Works 87,emma.brown@north-works-87.example.com,250,India,Website
+L0034,Marketing Nurture,P3,Disqualified,5.75,Lead status is Disqualified,Sofia,Iyer,Zen Works 68,sofia.iyer@zen-works-68.example.com,,United States,Outbound
+L0199,Marketing Nurture,P3,Disqualified,5.75,Lead status is Disqualified,Isha,Fox,Bright Studio 37,isha.fox@bright-studio-37.example.com,40,United States,Trade Show
+L0201,Marketing Nurture,P3,Disqualified,5.75,Lead status is Disqualified,Liam,Kapoor,Cedar Retail 63,liam.kapoor@cedar-retail-63.example.com,250,United Kingdom,Webinar
+L0216,Marketing Nurture,P3,Disqualified,4.0,Lead status is Disqualified,Nina,Brown,Orbit Systems 82,nina.brown@orbit-systems-82.example.com,1200,United Kingdom,Webinar
+L0215,Marketing Nurture,P3,Disqualified,3.75,Lead status is Disqualified,Dev,Garcia,Zen Finance 35,dev.garcia@zen-finance-35.example.com,25,United States,Trade Show
+L0189,Marketing Nurture,P3,Subscriber,3.0,Captured lead with no recent engagement,Isha,Singh,Pioneer Labs 57,isha.singh@pioneer-labs-57.example.com,80,UAE,Paid Search
+L0084,Marketing Nurture,P3,Subscriber,2.25,Captured lead with no recent engagement,Noah,Lee,Zen Foods 47,noah.lee@zen-foods-47.example.com,,India,Referral
+L0097,Marketing Nurture,P3,Disqualified,2.25,Lead status is Disqualified,Liam,Müller,Orbit Logistics 34,liam.muller@orbit-logistics-34.example.com,80,India,Website
+L0027,Marketing Nurture,P3,Subscriber,2.0,Captured lead with no recent engagement,Lucas,Nguyen,Nova Works 38,lucas.nguyen@nova-works-38.example.com,250,United Kingdom,Outbound
+L0059,Marketing Nurture,P3,Subscriber,2.0,Captured lead with no recent engagement,Noah,Walker,Bright Works 96,noah.walker@bright-works-96.example.com,3000,United States,Outbound
+L0068,Marketing Nurture,P3,Subscriber,2.0,Captured lead with no recent engagement,Dev,Walker,Nova Logistics 10,dev.walker@nova-logistics-10.example.com,150,India,Webinar
+L0087,Marketing Nurture,P3,Disqualified,2.0,Lead status is Disqualified,Sofia,Roy,North Retail 95,sofia.roy@north-retail-95.example.com,,United Kingdom,Webinar
+L0089,Marketing Nurture,P3,Subscriber,2.0,Captured lead with no recent engagement,Aarav,Lee,Nova Health 27,aarav.lee@nova-health-27.example.com,1200,United States,Website
+L0099,Marketing Nurture,P3,Disqualified,2.0,Lead status is Disqualified,Priya,Mehta,North Logistics 51,priya.mehta@north-logistics-51.example.com,3000,India,Referral
+L0176,Marketing Nurture,P3,Subscriber,2.0,Captured lead with no recent engagement,Omar,Brown,Zen Foods 56,omar.brown@zen-foods-56.example.com,3000,UAE,Outbound
+L0230,Marketing Nurture,P3,Disqualified,2.0,Lead status is Disqualified,Kabir,Das,Zen Systems 44,kabir.das@zen-systems-44.example.com,40,United Kingdom,Trade Show
+L0010,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Rohan,Costa,Pioneer Studio 78,rohan.costa@pioneer-studio-78.example.com,80,United States,Partner
+L0020,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Dev,Costa,Orbit Health 61,dev.costa@orbit-health-61.example.com,250,United Kingdom,Partner
+L0046,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Chloe,Das,North Mobility 18,chloe.das@north-mobility-18.example.com,1200,India,Partner
+L0047,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Nina,Brown,North Labs 10,nina.brown@north-labs-10.example.com,650,United States,Partner
+L0052,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Noah,Brown,Zen Studio 52,noah.brown@zen-studio-52.example.com,1200,Germany,Paid Search
+L0057,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Nina,Nguyen,Nova Logistics 2,nina.nguyen@nova-logistics-2.example.com,150,Germany,Trade Show
+L0080,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Liam,Smith,Cedar Studio 96,liam.smith@cedar-studio-96.example.com,150,India,Partner
+L0095,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Aarav,Kapoor,Orbit Logistics 43,aarav.kapoor@orbit-logistics-43.example.com,3000,India,Website
+L0107,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Dev,Roy,Zen Health 61,dev.roy@zen-health-61.example.com,80,India,Webinar
+L0114,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Hana,Patel,Blue Labs 65,hana.patel@blue-labs-65.example.com,650,United States,Website
+L0125,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Noah,Roy,Zen Finance 41,noah.roy@zen-finance-41.example.com,400,United Kingdom,Referral
+L0156,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Kabir,Fox,Bright Works 6,kabir.fox@bright-works-6.example.com,80,India,Partner
+L0219,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Sofia,Silva,Summit Works 50,sofia.silva@summit-works-50.example.com,12,United States,Webinar
+L0229,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Maya,Kapoor,North Studio 55,maya.kapoor@north-studio-55.example.com,400,Germany,Website
+L0232,Marketing Nurture,P3,Subscriber,1.5,Captured lead with no recent engagement,Noah,Mehta,Cedar Studio 25,noah.mehta@cedar-studio-25.example.com,25,India,Webinar
+L0008,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Arjun,Silva,Zen Finance 97,arjun.silva@zen-finance-97.example.com,650,United Kingdom,Webinar
+L0013,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Ethan,Smith,Zen Retail 14,ethan.smith@zen-retail-14.example.com,150,United States,Website
+L0017,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Maya,Rossi,Orbit Health 9,maya.rossi@orbit-health-9.example.com,400,United States,Website
+L0071,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Dev,Kapoor,Bright Foods 22,dev.kapoor@bright-foods-22.example.com,40,United Kingdom,Referral
+L0090,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Rohan,Smith,Zen Mobility 8,rohan.smith@zen-mobility-8.example.com,400,United Kingdom,Partner
+L0120,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Hana,Patel,Zen Systems 63,hana.patel@zen-systems-63.example.com,3000,Germany,Website
+L0135,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Olivia,Roy,Apex Finance 36,olivia.roy@apex-finance-36.example.com,80,India,Paid Search
+L0140,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Chloe,Fox,Summit Mobility 74,chloe.fox@summit-mobility-74.example.com,1200,United Kingdom,Website
+L0163,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Arjun,Patel,Summit Systems 57,arjun.patel@summit-systems-57.example.com,400,India,Partner
+L0166,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Olivia,Rossi,Zen Studio 27,olivia.rossi@zen-studio-27.example.com,,UAE,Outbound
+L0169,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Sofia,Brown,Zen Foods 53,sofia.brown@zen-foods-53.example.com,12,United States,Referral
+L0177,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Hana,Lee,Apex Works 83,hana.lee@apex-works-83.example.com,12,India,Paid Search
+L0184,Marketing Nurture,P3,Subscriber,1.0,Captured lead with no recent engagement,Sofia,Garcia,North Mobility 17,sofia.garcia@north-mobility-17.example.com,400,United States,Paid Search
+L0045,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Lucas,Patel,North Foods 47,lucas.patel@north-foods-47.example.com,,United States,Outbound
+L0091,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Isha,Das,Orbit Finance 53,isha.das@orbit-finance-53.example.com,25,India,Website
+L0132,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Aarav,Sharma,Zen Studio 16,aarav.sharma@zen-studio-16.example.com,1200,India,Paid Search
+L0160,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Arjun,Khan,Cedar Labs 84,arjun.khan@cedar-labs-84.example.com,3000,India,Outbound
+L0161,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Lucas,Khan,Summit Health 17,lucas.khan@summit-health-17.example.com,40,India,Referral
+L0170,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Dev,Fox,Blue Labs 25,dev.fox@blue-labs-25.example.com,250,India,Paid Search
+L0204,Marketing Nurture,P3,Subscriber,0.5,Captured lead with no recent engagement,Chloe,Kapoor,Zen Logistics 34,chloe.kapoor@zen-logistics-34.example.com,40,India,Referral
+L0002,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Priya,Fox,Summit Finance 27,priya.fox@summit-finance-27.example.com,150,United States,Website
+L0004,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Omar,Costa,Summit Systems 21,omar.costa@summit-systems-21.example.com,25,United States,Referral
+L0011,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Liam,Costa,Bright Works 24,liam.costa@bright-works-24.example.com,12,United Kingdom,Referral
+L0014,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Kabir,Khan,Cedar Labs 94,kabir.khan@cedar-labs-94.example.com,1200,UAE,Referral
+L0024,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Priya,Sharma,Blue Finance 8,priya.sharma@blue-finance-8.example.com,150,UAE,Partner
+L0028,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Kabir,Singh,Nova Mobility 49,kabir.singh@nova-mobility-49.example.com,,United States,Trade Show
+L0042,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Chloe,Mehta,North Mobility 95,chloe.mehta@north-mobility-95.example.com,250,United Kingdom,Partner
+L0043,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Maya,Iyer,Summit Logistics 26,maya.iyer@summit-logistics-26.example.com,12,United Kingdom,Referral
+L0067,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Maya,Smith,Cedar Foods 49,maya.smith@cedar-foods-49.example.com,1200,United States,Trade Show
+L0086,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Lucas,Garcia,Blue Finance 55,lucas.garcia@blue-finance-55.example.com,150,United States,Website
+L0101,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Arjun,Roy,Pioneer Mobility 87,arjun.roy@pioneer-mobility-87.example.com,3000,United States,Outbound
+L0127,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Arjun,Khan,Orbit Labs 23,arjun.khan@orbit-labs-23.example.com,3000,United States,Outbound
+L0137,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Isha,Brown,Orbit Retail 31,isha.brown@orbit-retail-31.example.com,80,United States,Webinar
+L0146,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Kabir,Mehta,Blue Retail 59,kabir.mehta@blue-retail-59.example.com,25,United States,Webinar
+L0149,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Ethan,Kapoor,Orbit Studio 20,ethan.kapoor@orbit-studio-20.example.com,3000,India,Website
+L0155,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Lucas,Costa,Apex Mobility 12,lucas.costa@apex-mobility-12.example.com,25,UAE,Partner
+L0159,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Hana,Mehta,Cedar Retail 74,hana.mehta@cedar-retail-74.example.com,40,India,Trade Show
+L0167,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Hana,Roy,Pioneer Labs 59,hana.roy@pioneer-labs-59.example.com,3000,India,Outbound
+L0188,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Liam,Brown,Cedar Finance 95,liam.brown@cedar-finance-95.example.com,400,India,Trade Show
+L0193,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Isha,Roy,Pioneer Retail 12,isha.roy@pioneer-retail-12.example.com,400,India,Partner
+L0198,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Dev,Kapoor,Pioneer Works 59,dev.kapoor@pioneer-works-59.example.com,150,United Kingdom,Referral
+L0206,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Sofia,Costa,Orbit Health 15,sofia.costa@orbit-health-15.example.com,40,United Kingdom,Trade Show
+L0208,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Chloe,Sharma,North Labs 96,chloe.sharma@north-labs-96.example.com,150,UAE,Webinar
+L0225,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Emma,Garcia,Orbit Logistics 57,emma.garcia@orbit-logistics-57.example.com,250,India,Website
+L0231,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Hana,Walker,Nova Mobility 79,hana.walker@nova-mobility-79.example.com,250,India,Outbound
+L0235,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Olivia,Rossi,Bright Studio 78,olivia.rossi@bright-studio-78.example.com,25,UAE,Outbound
+L0236,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Sofia,Brown,Apex Labs 94,sofia.brown@apex-labs-94.example.com,150,India,Partner
+L0238,Marketing Nurture,P3,Subscriber,0.0,Captured lead with no recent engagement,Emma,Das,Pioneer Finance 4,emma.das@pioneer-finance-4.example.com,650,United Kingdom,Outbound
