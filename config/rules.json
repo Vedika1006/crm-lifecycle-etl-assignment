@@ -1,0 +1,86 @@
+{
+  "rules_version": "1.0.0",
+  "rules_effective_from": "2026-11-16",
+  "_comment": "Every business threshold, weight and team name lives here. To change a rule, bump rules_version and add a note in docs/decisions.md. Old lifecycle snapshots keep the version they were made with.",
+
+  "score": {
+    "activity_weights": {
+      "web_visit": 1,
+      "email_open": 1,
+      "form_submit": 5,
+      "call": 8,
+      "meeting": 15,
+      "demo_request": 25
+    },
+    "recency": {
+      "recent_max_days": 30,
+      "mid_max_days": 90,
+      "recent_factor": 1.0,
+      "mid_factor": 0.5,
+      "old_factor": 0.25
+    },
+    "cap": 100
+  },
+
+  "thresholds": {
+    "mql_min_score": 30,
+    "sql_min_score": 60,
+    "sql_p1_min_score": 80
+  },
+
+  "routing": {
+    "renewal_window_days": 90,
+    "renewal_p1_within_days": 30,
+    "onboarding_within_days": 30,
+    "dormant_after_days": 90,
+    "enterprise_min_company_size": 200,
+    "open_opportunity_stages": ["Qualification", "Proposal", "Negotiation"],
+    "closed_lost_stage": "Closed Lost",
+    "risky_ticket": {
+      "escalated_any_severity": true,
+      "open_statuses": ["Open", "Pending"],
+      "severity": "High"
+    }
+  },
+
+  "teams": {
+    "inside_sales": "Inside Sales",
+    "enterprise_sales": "Enterprise Sales",
+    "onboarding": "Customer Success (Onboarding)",
+    "service": "Service",
+    "renewals": "Renewals",
+    "win_back": "Win-back",
+    "account_management": "Account Management",
+    "marketing_nurture": "Marketing Nurture",
+    "reactivation": "Reactivation"
+  },
+
+  "status_rank": {
+    "Converted": 4,
+    "Qualified": 3,
+    "Working": 2,
+    "New": 1,
+    "Lost": 0,
+    "Disqualified": 0
+  },
+
+  "valid_values": {
+    "lead_status": ["New", "Working", "Qualified", "Converted", "Lost", "Disqualified"],
+    "activity_type": ["web_visit", "email_open", "form_submit", "call", "meeting", "demo_request"],
+    "opportunity_stage": ["Qualification", "Proposal", "Negotiation", "Closed Won", "Closed Lost"],
+    "ticket_status": ["Open", "Pending", "Escalated", "Closed"],
+    "severity": ["Low", "Medium", "High"]
+  },
+
+  "country_aliases": {
+    "usa": "United States",
+    "us": "United States",
+    "united states": "United States",
+    "india": "India",
+    "in": "India",
+    "uk": "United Kingdom",
+    "united kingdom": "United Kingdom",
+    "germany": "Germany",
+    "uae": "UAE"
+  }
+}

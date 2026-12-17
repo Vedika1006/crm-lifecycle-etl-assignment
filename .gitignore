@@ -1,0 +1,9 @@
+# Personal interview prep: never commit
+INTERVIEW_NOTES.md
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
