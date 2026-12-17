@@ -13,6 +13,12 @@ and `sqlite3` only** (no pandas); `pytest` is used only for the tests.
 
 ## Setup and run (Windows PowerShell)
 
+> **Note on the data:** the five raw CSVs are intentionally **not included** in
+> this repository, because the brief says the synthetic data must not be
+> published. Before running the pipeline, a reviewer should copy the five files
+> (`leads.csv`, `activities.csv`, `opportunities.csv`, `orders.csv`,
+> `tickets.csv`) into `data/raw/`.
+
 From a clean checkout, in the project root:
 
 ```powershell
