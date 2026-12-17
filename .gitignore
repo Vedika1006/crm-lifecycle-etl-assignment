@@ -10,3 +10,5 @@ venv/
 output/warehouse.db
 data/raw/
 docs/brief/
+data/raw/
+docs/brief/
